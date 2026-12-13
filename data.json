@@ -1,6 +1,12 @@
 {
   "maps": [
     {
+      "id": "mxm2hwoy0mvy",
+      "name": "AUTO WALK GUNUNG",
+      "image": "images/mxm2hwoy0mvy.jpg",
+      "scripts": []
+    },
+    {
       "id": "mxm0adcgqubl",
       "name": "FISCH",
       "image": "images/mxm0adcgqubl.jpg",
