@@ -1,3 +1,10 @@
 {
-  "maps": []
+  "maps": [
+    {
+      "id": "mxm0adcgqubl",
+      "name": "FISCH",
+      "image": "images/mxm0adcgqubl.jpg",
+      "scripts": []
+    }
+  ]
 }
