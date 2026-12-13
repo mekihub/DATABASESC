@@ -1,12 +1,6 @@
 {
   "maps": [
     {
-      "id": "mxm2fluemoch",
-      "name": "AUTO WALK",
-      "image": "images/mxm2fluemoch.jpg",
-      "scripts": []
-    },
-    {
       "id": "mxm0adcgqubl",
       "name": "FISCH",
       "image": "images/mxm0adcgqubl.jpg",
