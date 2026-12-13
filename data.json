@@ -4,16 +4,7 @@
       "id": "mxm0adcgqubl",
       "name": "FISCH",
       "image": "images/mxm0adcgqubl.jpg",
-      "scripts": [
-        {
-          "id": "mxm0j03fkdaz",
-          "title": "MENG HUB",
-          "desc": "MENG HUB ( NO KEY )",
-          "link": "https://sfl.gl/vIo4fXj",
-          "image": "images/mxm0j03fkdaz.jpg",
-          "date": "2026-12-13T15:42:49.659Z"
-        }
-      ]
+      "scripts": []
     }
   ]
 }
