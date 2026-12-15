@@ -65,7 +65,16 @@
       "id": "mxoetm9hmq7a",
       "name": "Melt & Steal an Egg",
       "image": "images/mxoetm9hmq7a.jpg",
-      "scripts": []
+      "scripts": [
+        {
+          "id": "mxofafd6i71c",
+          "title": "Spiritual gaming",
+          "desc": "No key",
+          "link": "https://sfl.gl/ohiSgO",
+          "image": "images/mxofafd6i71c.jpg",
+          "date": "2026-12-15T08:11:36.138Z"
+        }
+      ]
     }
   ]
 }
