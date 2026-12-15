@@ -133,7 +133,16 @@
       "id": "mxorjxa542qd",
       "name": "Steal an egg",
       "image": "images/mxorjxa542qd.jpg",
-      "scripts": []
+      "scripts": [
+        {
+          "id": "mxorkbqkpvoq",
+          "title": "Akkiwi hub",
+          "desc": "No key",
+          "link": "https://sfl.gl/lb4u6wO",
+          "image": "",
+          "date": "2026-12-15T13:55:13.388Z"
+        }
+      ]
     },
     {
       "id": "mxoozg84wxko",
