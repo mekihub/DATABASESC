@@ -42,7 +42,16 @@
       "id": "mxorp4zt76cl",
       "name": "Break and steal an egg",
       "image": "images/mxorp4zt76cl.jpg",
-      "scripts": []
+      "scripts": [
+        {
+          "id": "mxorpbfnhq3l",
+          "title": "Akkiwi hub",
+          "desc": "No key",
+          "link": "https://sfl.gl/lb4u6wO",
+          "image": "images/mxorpbfnhq3l.jpg",
+          "date": "2026-12-15T13:59:06.275Z"
+        }
+      ]
     },
     {
       "id": "mxoemyt304xj",
