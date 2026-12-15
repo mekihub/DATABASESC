@@ -1,6 +1,12 @@
 {
   "maps": [
     {
+      "id": "mxop5dysl0fo",
+      "name": "99 NIGHT IN THE FOREST",
+      "image": "images/mxop5dysl0fo.jpg",
+      "scripts": []
+    },
+    {
       "id": "mxm2hwoy0mvy",
       "name": "AUTO WALK GUNUNG",
       "image": "images/mxm2hwoy0mvy.jpg",
