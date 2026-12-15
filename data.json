@@ -125,7 +125,16 @@
       "id": "mxorqi5l08zr",
       "name": "My anime mine",
       "image": "images/mxorqi5l08zr.jpg",
-      "scripts": []
+      "scripts": [
+        {
+          "id": "mxorqoq5dla5",
+          "title": "Akkiwi hub",
+          "desc": "No key",
+          "link": "https://sfl.gl/lb4u6wO",
+          "image": "images/mxorqoq5dla5.jpg",
+          "date": "2026-12-15T14:00:10.157Z"
+        }
+      ]
     },
     {
       "id": "mxofpxhth2xy",
