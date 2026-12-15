@@ -80,7 +80,16 @@
       "id": "mxormsyod0qe",
       "name": "Grow a plant",
       "image": "images/mxormsyod0qe.jpg",
-      "scripts": []
+      "scripts": [
+        {
+          "id": "mxormze5ngm4",
+          "title": "Akkiwi hub",
+          "desc": "No key",
+          "link": "https://sfl.gl/lb4u6wO",
+          "image": "images/mxormze5ngm4.jpg",
+          "date": "2026-12-15T13:57:17.357Z"
+        }
+      ]
     },
     {
       "id": "mxoetm9hmq7a",
